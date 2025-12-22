@@ -51,12 +51,41 @@
                 margin: 0px;
                 display:flex ;
                 justify-content: space-between;
+                 position: sticky;
+  top: 0;
+  z-index: 1000;
             }
+
+            a {
+  text-decoration: none;
+  color: black; 
+  font-weight: 500;
+}
+
+a:hover {
+  color: #0f3f78;
+}
+
+a:visited {
+  color: #15529d;
+}
+
             .tag{
-                float: right;
-                padding: 10px;
-                font-size: 22px;
-            }
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px;
+  font-size: 16px;
+}
+.role {
+  font-size: 20px;
+  font-weight: 500;
+  color: #15529d;
+  margin-bottom: 10px;
+}
+
+
+            
             .sec {
                display: flex;
                justify-content: center;
@@ -74,14 +103,29 @@
                 width: 400px;
                 height:400px;
             }
-            button{
-                border: none;
-                border-radius: 50%;
-                padding: 30px;
-                margin-right:20px;
-                background-color: #97ACCF;
-                text-align: center;
-            }
+           .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 70px;
+  background-color: #97ACCF;
+  color: #0a2a66;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #15529d;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+
+
             #para {
                 width: 100%;
                 max-width: 600px;
@@ -141,6 +185,27 @@
                 background-color: #BFD6D9;
                 border-radius: 8px;
             }
+            .project-links {
+  margin-top: 15px;
+  display: flex;
+  gap: 15px;
+}
+
+.project-btn {
+  padding: 8px 16px;
+  background-color: #BFD6D9;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0a2a66;
+  transition: all 0.3s ease;
+}
+
+.project-btn:hover {
+  background-color: #15529d;
+  color: #fff;
+}
+
             #pro{
                 display: flex;
                 gap:30px;
@@ -152,7 +217,12 @@
                 margin: 20px;
                 padding: 15px;
                 height: 10%;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
             }
+            #p1:hover {
+  transform: translateY(-5px);
+  box-shadow: 8px 8px 15px rgba(0,0,0,0.15);
+}
             #expertise{
                 margin: 10px;
                 padding: 15px;
@@ -171,6 +241,13 @@
                 background:#93A3BB; 
                 height:6px; 
             }
+            .skill-bar {
+  background: #93A3BB;
+  height: 6px;
+  width: 0;
+  transition: width 1.8s ease-in-out;
+}
+
             #resume{
                 margin: 10px;
                 padding: 15px;
@@ -204,6 +281,14 @@
                gap:80px;
                padding: 7px;
             }
+            .foo a {
+  color: #2c2c2c;
+}
+
+.foo a:hover {
+  color: #15529d;
+}
+
             #in{
                 border-radius: 10px;
                 background:#93A3BB; 
@@ -252,10 +337,21 @@
               flex-direction: column;
               align-items: center;
               margin-bottom:20px;
+               display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
             }
             #r2 {
              width: 100%;
              margin-bottom:0px;
+             background-color: #BFD6D9;
+    border-radius: 10px;
+    padding: 25px;
+    width: 300px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
             }
             #expertise{
                 margin:20px;
